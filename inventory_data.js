@@ -1,10 +1,10 @@
 window.INVENTORY = {
- "updated": "2026-11-27 15:37",
+ "updated": "2026-11-28 17:18",
  "counts": {
   "EXSEA": 22,
   "NILE": 25,
   "NILE-TradeIn": 0,
-  "ATM": 295
+  "ATM": 294
  },
  "cars": [
   {
@@ -20,7 +20,7 @@ window.INVENTORY = {
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
     "https://exsea.jp/wp-content/uploads/2026/11/スクリーンショット-2026-11-17-113424.png",
-    "https://exsea.jp/wp-content/uploads/2026/11/スクリーンショット-2026-11-17-120110.png"
+    "https://exsea.jp/wp-content/uploads/2026/11/PB270839.jpg"
    ],
    "fuel": "Hybrid",
    "ref": ""
@@ -2483,24 +2483,6 @@ window.INVENTORY = {
    ],
    "fuel": "Petrol",
    "ref": "CH0000064511"
-  },
-  {
-   "source": "ATM",
-   "name": "HONDA S660 α",
-   "grade": "",
-   "year": "",
-   "km": "",
-   "fob_jpy": 1963041,
-   "fob_usd": 12325,
-   "link": "https://atm-international.co.jp/products/honda-s660-ƒ-ch0000064300",
-   "img": "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_bcd2fcef-8380-4d93-a38f-041c883f4470.jpg?v=1795057436",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_bcd2fcef-8380-4d93-a38f-041c883f4470.jpg?v=1795057436",
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_2_846e93af-77a6-4cdf-b7fd-8e111a02d277.jpg?v=1795057436",
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_3_522ac6c3-7c52-401b-9008-800b40e61077.jpg?v=1795057436"
-   ],
-   "fuel": "Petrol",
-   "ref": "CH0000064300"
   },
   {
    "source": "ATM",
