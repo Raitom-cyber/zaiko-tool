@@ -1,12 +1,30 @@
 window.INVENTORY = {
- "updated": "2026-11-28 17:18",
+ "updated": "2026-11-29 11:20",
  "counts": {
-  "EXSEA": 22,
+  "EXSEA": 23,
   "NILE": 25,
   "NILE-TradeIn": 0,
   "ATM": 294
  },
  "cars": [
+  {
+   "source": "EXSEA",
+   "name": "Nissan Note",
+   "grade": "X",
+   "year": "2018",
+   "km": "77018",
+   "fob_jpy": 470000,
+   "fob_usd": 2994,
+   "link": "https://exsea.jp/auto_listing/nissan-note-e12-572970-2/",
+   "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
+   "imgs": [
+    "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
+    "https://exsea.jp/wp-content/uploads/2026/11/PB270684.jpg",
+    "https://exsea.jp/wp-content/uploads/2026/11/PB270726.jpg"
+   ],
+   "fuel": "Petrol",
+   "ref": ""
+  },
   {
    "source": "EXSEA",
    "name": "Honda Shuttle",
@@ -37,8 +55,8 @@ window.INVENTORY = {
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
-    "https://exsea.jp/wp-content/uploads/2026/11/スクリーンショット-2026-11-17-232654.png",
-    "https://exsea.jp/wp-content/uploads/2026/11/スクリーンショット-2026-11-17-232843.png"
+    "https://exsea.jp/wp-content/uploads/2026/11/PB270745.jpg",
+    "https://exsea.jp/wp-content/uploads/2026/11/PB270790.jpg"
    ],
    "fuel": "Petrol",
    "ref": ""
@@ -157,8 +175,8 @@ window.INVENTORY = {
    "grade": "2.0XT EyeSight",
    "year": "2013",
    "km": "106952",
-   "fob_jpy": 550000,
-   "fob_usd": 3503,
+   "fob_jpy": 400000,
+   "fob_usd": 2548,
    "link": "https://exsea.jp/auto_listing/subaru-forester-sjg-008944/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -175,14 +193,14 @@ window.INVENTORY = {
    "grade": "2.0i-S EyeSight",
    "year": "2013",
    "km": "61748",
-   "fob_jpy": 670000,
-   "fob_usd": 4268,
+   "fob_jpy": 470000,
+   "fob_usd": 2994,
    "link": "https://exsea.jp/auto_listing/subaru-forester-sj5-031769/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
     "https://exsea.jp/wp-content/uploads/2026/08/2-2-2.jpg",
-    "https://exsea.jp/wp-content/uploads/2026/08/2-48-2.jpg"
+    "https://exsea.jp/wp-content/uploads/2024/11/Group-1000004424.png"
    ],
    "fuel": "Petrol",
    "ref": ""
@@ -193,14 +211,14 @@ window.INVENTORY = {
    "grade": "X",
    "year": "2007",
    "km": "79137",
-   "fob_jpy": 300000,
-   "fob_usd": 1911,
+   "fob_jpy": 250000,
+   "fob_usd": 1592,
    "link": "https://exsea.jp/auto_listing/toyota-corolla-fielder-nze141-9045115/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
     "https://exsea.jp/wp-content/uploads/2026/08/2-2.jpg",
-    "https://exsea.jp/wp-content/uploads/2026/08/2-44.jpg"
+    "https://exsea.jp/wp-content/uploads/2024/11/Group-1000004424.png"
    ],
    "fuel": "Petrol",
    "ref": ""
@@ -211,8 +229,8 @@ window.INVENTORY = {
    "grade": "15S",
    "year": "2017",
    "km": "55415",
-   "fob_jpy": 930000,
-   "fob_usd": 5924,
+   "fob_jpy": 850000,
+   "fob_usd": 5414,
    "link": "https://exsea.jp/auto_listing/mazda-axela-sports-bm5fs-405257/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -229,14 +247,14 @@ window.INVENTORY = {
    "grade": "G",
    "year": "2017",
    "km": "100084",
-   "fob_jpy": 550000,
-   "fob_usd": 3503,
+   "fob_jpy": 460000,
+   "fob_usd": 2930,
    "link": "https://exsea.jp/auto_listing/nhp10-6602609-toyota-aqua%e3%80%80/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
     "https://exsea.jp/wp-content/uploads/2026/06/P6290006.jpg",
-    "https://exsea.jp/wp-content/uploads/2026/06/P6290076.jpg"
+    "https://exsea.jp/wp-content/uploads/2024/11/Group-1000004424.png"
    ],
    "fuel": "Hybrid",
    "ref": ""
@@ -283,14 +301,14 @@ window.INVENTORY = {
    "grade": "13S",
    "year": "2016",
    "km": "93256",
-   "fob_jpy": 380000,
-   "fob_usd": 2420,
+   "fob_jpy": 310000,
+   "fob_usd": 1975,
    "link": "https://exsea.jp/auto_listing/mazda-demio-dj3fs-140180/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
     "https://exsea.jp/wp-content/uploads/2026/04/DJ-1.jpg",
-    "https://exsea.jp/wp-content/uploads/2026/04/DJ-44.jpg"
+    "https://exsea.jp/wp-content/uploads/2024/11/Group-1000004424.png"
    ],
    "fuel": "Petrol",
    "ref": ""
