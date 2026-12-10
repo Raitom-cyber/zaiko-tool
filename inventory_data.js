@@ -1,10 +1,10 @@
 window.INVENTORY = {
- "updated": "2026-12-08 09:04",
+ "updated": "2026-12-10 00:24",
  "counts": {
   "EXSEA": 19,
   "NILE": 30,
   "NILE-TradeIn": 0,
-  "ATM": 295
+  "ATM": 294
  },
  "cars": [
   {
@@ -14,13 +14,13 @@ window.INVENTORY = {
    "year": "2017",
    "km": "104489",
    "fob_jpy": 640000,
-   "fob_usd": 4076,
+   "fob_usd": 4051,
    "link": "https://exsea.jp/auto_listing/honda-fit-hybrid-gp5-1307925/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
     "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
-    "https://exsea.jp/wp-content/uploads/2026/12/スクリーンショット-2026-12-04-104540.png",
-    "https://exsea.jp/wp-content/uploads/2026/12/スクリーンショット-2026-12-04-104710.png"
+    "https://exsea.jp/wp-content/uploads/2026/12/GP5-1307925_02.jpg",
+    "https://exsea.jp/wp-content/uploads/2026/12/GP5-1307925_56.jpg"
    ],
    "fuel": "Hybrid",
    "ref": ""
@@ -32,7 +32,7 @@ window.INVENTORY = {
    "year": "2018",
    "km": "77018",
    "fob_jpy": 470000,
-   "fob_usd": 2994,
+   "fob_usd": 2975,
    "link": "https://exsea.jp/auto_listing/nissan-note-e12-572970-2/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -50,7 +50,7 @@ window.INVENTORY = {
    "year": "2018",
    "km": "111461",
    "fob_jpy": 620000,
-   "fob_usd": 3949,
+   "fob_usd": 3924,
    "link": "https://exsea.jp/auto_listing/honda-shuttle-gp7-2000454/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -68,7 +68,7 @@ window.INVENTORY = {
    "year": "2018",
    "km": "54590",
    "fob_jpy": 410000,
-   "fob_usd": 2611,
+   "fob_usd": 2595,
    "link": "https://exsea.jp/auto_listing/nissan-nv150-vy12-261876/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -86,7 +86,7 @@ window.INVENTORY = {
    "year": "2011",
    "km": "142365",
    "fob_jpy": 320000,
-   "fob_usd": 2038,
+   "fob_usd": 2025,
    "link": "https://exsea.jp/auto_listing/toyota-sienta-ncp81-5144702/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -104,7 +104,7 @@ window.INVENTORY = {
    "year": "2015",
    "km": "55190",
    "fob_jpy": 430000,
-   "fob_usd": 2739,
+   "fob_usd": 2722,
    "link": "https://exsea.jp/auto_listing/honda-fit-gk3-1104198/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -122,7 +122,7 @@ window.INVENTORY = {
    "year": "2008",
    "km": "60859",
    "fob_jpy": 300000,
-   "fob_usd": 1911,
+   "fob_usd": 1899,
    "link": "https://exsea.jp/auto_listing/honda-fit-ge6-1117299/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -140,7 +140,7 @@ window.INVENTORY = {
    "year": "2018",
    "km": "117553",
    "fob_jpy": 360000,
-   "fob_usd": 2293,
+   "fob_usd": 2278,
    "link": "https://exsea.jp/auto_listing/nissan-note-e12-572970/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -158,7 +158,7 @@ window.INVENTORY = {
    "year": "2017",
    "km": "131002",
    "fob_jpy": 460000,
-   "fob_usd": 2930,
+   "fob_usd": 2911,
    "link": "https://exsea.jp/auto_listing/toyota-vitz-ksp130-2217118/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -176,7 +176,7 @@ window.INVENTORY = {
    "year": "2013",
    "km": "106952",
    "fob_jpy": 400000,
-   "fob_usd": 2548,
+   "fob_usd": 2532,
    "link": "https://exsea.jp/auto_listing/subaru-forester-sjg-008944/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -194,7 +194,7 @@ window.INVENTORY = {
    "year": "2013",
    "km": "61748",
    "fob_jpy": 470000,
-   "fob_usd": 2994,
+   "fob_usd": 2975,
    "link": "https://exsea.jp/auto_listing/subaru-forester-sj5-031769/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -212,7 +212,7 @@ window.INVENTORY = {
    "year": "2007",
    "km": "79137",
    "fob_jpy": 250000,
-   "fob_usd": 1592,
+   "fob_usd": 1582,
    "link": "https://exsea.jp/auto_listing/toyota-corolla-fielder-nze141-9045115/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -230,7 +230,7 @@ window.INVENTORY = {
    "year": "2017",
    "km": "55415",
    "fob_jpy": 850000,
-   "fob_usd": 5414,
+   "fob_usd": 5380,
    "link": "https://exsea.jp/auto_listing/mazda-axela-sports-bm5fs-405257/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -248,7 +248,7 @@ window.INVENTORY = {
    "year": "1999",
    "km": "64276",
    "fob_jpy": 400000,
-   "fob_usd": 2548,
+   "fob_usd": 2532,
    "link": "https://exsea.jp/auto_listing/daihatsu-hijet-s200p-0021391/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -266,7 +266,7 @@ window.INVENTORY = {
    "year": "1996",
    "km": "90235",
    "fob_jpy": 700000,
-   "fob_usd": 4459,
+   "fob_usd": 4430,
    "link": "https://exsea.jp/auto_listing/bd5-020883-subaru-legacy/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -284,7 +284,7 @@ window.INVENTORY = {
    "year": "2016",
    "km": "59560",
    "fob_jpy": 800000,
-   "fob_usd": 5096,
+   "fob_usd": 5063,
    "link": "https://exsea.jp/auto_listing/honda-fit-gp5-1211534/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -302,7 +302,7 @@ window.INVENTORY = {
    "year": "1998",
    "km": "90498",
    "fob_jpy": 380000,
-   "fob_usd": 2420,
+   "fob_usd": 2405,
    "link": "https://exsea.jp/auto_listing/nissan-march-fhk11-102835/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -320,7 +320,7 @@ window.INVENTORY = {
    "year": "1999",
    "km": "67748",
    "fob_jpy": 900000,
-   "fob_usd": 5732,
+   "fob_usd": 5696,
    "link": "https://exsea.jp/auto_listing/toyota-caldina-st215-3034844/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -338,7 +338,7 @@ window.INVENTORY = {
    "year": "1996",
    "km": "70965",
    "fob_jpy": 800000,
-   "fob_usd": 5096,
+   "fob_usd": 5063,
    "link": "https://exsea.jp/auto_listing/mitsubishi-gto-z15a-0200711/",
    "img": "https://exsea.jp/wp-content/uploads/2024/04/Expert-Service-Agent2.png",
    "imgs": [
@@ -2514,24 +2514,6 @@ window.INVENTORY = {
    ],
    "fuel": "Petrol",
    "ref": "CH0000064511"
-  },
-  {
-   "source": "ATM",
-   "name": "HONDA S660 α",
-   "grade": "",
-   "year": "",
-   "km": "",
-   "fob_jpy": 1980865,
-   "fob_usd": 12325,
-   "link": "https://atm-international.co.jp/products/honda-s660-ƒ-ch0000064300",
-   "img": "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_bcd2fcef-8380-4d93-a38f-041c883f4470.jpg?v=1795057436",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_bcd2fcef-8380-4d93-a38f-041c883f4470.jpg?v=1795057436",
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_2_846e93af-77a6-4cdf-b7fd-8e111a02d277.jpg?v=1795057436",
-    "https://cdn.shopify.com/s/files/1/0676/6179/1306/files/GetPicture_3_522ac6c3-7c52-401b-9008-800b40e61077.jpg?v=1795057436"
-   ],
-   "fuel": "Petrol",
-   "ref": "CH0000064300"
   },
   {
    "source": "ATM",
